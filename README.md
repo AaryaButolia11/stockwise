@@ -1,4 +1,4 @@
-# StockWise — AI-Powered Stock Intelligence for Nifty 50
+# StockWise — AI-Powered Stock Intelligence for Nifty 50.
 
 > **LSTM price forecasting · Live NSE data · Paper trading portfolio · Auto stop-loss/take-profit · SMS + WhatsApp alerts**
 
